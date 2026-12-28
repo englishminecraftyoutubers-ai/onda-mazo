@@ -1,0 +1,20 @@
+ONDA DEL MAZO - Fabric 1.21.11
+
+COMPILAR (gratis, en GitHub)
+1. Descomprime este zip.
+2. En github.com crea un repositorio nuevo (puede ser privado).
+3. "Add file" > "Upload files": arrastra TODO el contenido de la carpeta onda-mazo,
+   incluida la carpeta .github, y pulsa "Commit changes".
+4. Pestaña "Actions": espera a que "Compilar mod" salga en verde.
+5. Entra en esa ejecución y descarga "onda-mazo" (abajo, en Artifacts).
+6. Dentro está onda-mazo-1.0.0.jar.
+
+INSTALAR
+Pon el .jar y Fabric API (1.21.11) en la carpeta mods de tu mundo o del servidor.
+Tus amigos no necesitan instalar nada.
+
+USAR
+Golpea a un mob o jugador con el mazo cayendo 5, 15 o 30 bloques. Recarga: 10 s.
+
+Si se queda algún trozo del anillo en el mundo:
+/kill @e[type=minecraft:block_display,tag=onda_mazo]
